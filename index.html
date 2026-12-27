@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiohead Fan Site | Accueil</title>
+
+  <!-- 1) Bootstrap 4.6 (en premier) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- 2) Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <!-- 3) Nos fichiers CSS (après Bootstrap pour passer devant) -->
+  <link rel="stylesheet" href="css/commun.css">
+  <link rel="stylesheet" href="css/etudiant1.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE (identique sur toutes les pages) ===== -->
+  <header class="header">
+    <a href="index.html" class="logo">RADIOHEAD<span>fan site</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="actif">Accueil</a></li>
+        <li><a href="histoire.html">Histoire</a></li>
+        <li><a href="membres.html">Membres</a></li>
+        <li><a href="albums.html">Albums</a></li>
+        <li><a href="art.html">Univers visuel</a></li>
+        <li><a href="contact.html">Fan club</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== BANNIÈRE PRINCIPALE avec boutons Bootstrap ===== -->
+    <section class="hero">
+      <p class="hero-sur-titre">Abingdon, Angleterre — depuis 1985</p>
+      <h1 class="glitch" data-text="RADIOHEAD">RADIOHEAD</h1>
+      <p class="hero-texte">Cinq musiciens, neuf albums et plus de trente ans à réinventer le rock.</p>
+      <div class="hero-boutons">
+        <!-- Composant Bootstrap : boutons -->
+        <a href="histoire.html" class="btn btn-radiohead">Découvrir leur histoire</a>
+        <a href="albums.html" class="btn btn-outline-light btn-carre">Écouter les albums</a>
+      </div>
+    </section>
+
+    <!-- ===== PRÉSENTATION ===== -->
+    <section class="section">
+      <h2 class="titre-section">Qui sont-ils ?</h2>
+      <p class="intro">
+        Radiohead est un groupe britannique né au lycée, près d'Oxford, sous le nom
+        de « On a Friday ». Devenu Radiohead en 1991, il commence par un rock à
+        guitares avant de se tourner vers des sons électroniques et expérimentaux.
+        Le groupe est connu pour ne jamais refaire deux fois le même album, pour ses
+        pochettes artistiques et pour ses idées originales, comme la sortie d'un album
+        à prix libre en 2007.
+      </p>
+
+      <!-- Chiffres clés -->
+      <div class="chiffres">
+        <div class="chiffre"><span>1985</span><p>Création du groupe</p></div>
+        <div class="chiffre"><span>5</span><p>Membres</p></div>
+        <div class="chiffre"><span>9</span><p>Albums studio</p></div>
+      </div>
+    </section>
+
+    <!-- ===== CARROUSEL BOOTSTRAP : les grandes ères ===== -->
+    <section class="section">
+      <h2 class="titre-section">Les grandes ères</h2>
+
+      <!-- Composant Bootstrap : carrousel -->
+      <div id="carrouselEres" class="carousel slide" data-ride="carousel" data-interval="4000">
+
+        <!-- Les petits traits en bas pour choisir une diapositive -->
+        <ol class="carousel-indicators">
+          <li data-target="#carrouselEres" data-slide-to="0" class="active"></li>
+          <li data-target="#carrouselEres" data-slide-to="1"></li>
+          <li data-target="#carrouselEres" data-slide-to="2"></li>
+          <li data-target="#carrouselEres" data-slide-to="3"></li>
+        </ol>
+
+        <!-- Les diapositives -->
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="diapo diapo-ok">
+              <h3>OK COMPUTER</h3>
+              <p>1997 — L'album qui les rend célèbres dans le monde entier, autour de la technologie et de la solitude moderne.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo diapo-kida">
+              <h3>KID A</h3>
+              <p>2000 — Un virage radical vers la musique électronique, qui surprend puis fascine leurs fans.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo diapo-rainbows">
+              <h3>IN RAINBOWS</h3>
+              <p>2007 — Sorti en ligne à prix libre : chacun payait ce qu'il voulait pour le télécharger.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo diapo-moon">
+              <h3>A MOON SHAPED POOL</h3>
+              <p>2016 — Un album calme et mélancolique, porté par des cordes et du piano.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flèches précédent / suivant -->
+        <a class="carousel-control-prev" href="#carrouselEres" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Précédent</span>
+        </a>
+        <a class="carousel-control-next" href="#carrouselEres" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Suivant</span>
+        </a>
+      </div>
+
+      <div class="centre">
+        <a href="albums.html" class="btn btn-radiohead">Voir toute la discographie</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE (identique sur toutes les pages) ===== -->
+  <footer class="footer">
+    <p>Radiohead Fan Site — site de fans non officiel, réalisé dans le cadre d'un projet HTML/CSS.</p>
+    <p>Site officiel du groupe : <a href="https://radiohead.com" target="_blank">radiohead.com</a></p>
+  </footer>
+
+  <!-- Scripts Bootstrap 4.6 (nécessaires pour le carrousel, le modal et l'alerte) -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
