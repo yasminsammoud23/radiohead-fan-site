@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiohead Fan Site | Fan club</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/commun.css">
+  <link rel="stylesheet" href="css/etudiant2.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">RADIOHEAD<span>fan site</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="histoire.html">Histoire</a></li>
+        <li><a href="membres.html">Membres</a></li>
+        <li><a href="albums.html">Albums</a></li>
+        <li><a href="art.html">Univers visuel</a></li>
+        <li><a href="contact.html" class="actif">Fan club</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="entete-page">
+      <h1>FAN CLUB</h1>
+      <p>Rejoignez la communauté et recevez les nouvelles du groupe.</p>
+    </div>
+
+    <section class="section zone-formulaire">
+
+      <!-- ===== Composant Bootstrap : ALERT (fermable avec la croix) ===== -->
+      <div class="alert alert-radiohead alert-dismissible fade show" role="alert">
+        <strong>Bienvenue !</strong> Les inscriptions au fan club sont ouvertes. C'est gratuit.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Fermer">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <!-- Alerte de confirmation, cachée au départ (classe d-none) -->
+      <div id="alerteMerci" class="alert alert-success d-none" role="alert">
+        <strong>Merci !</strong> Votre inscription a bien été prise en compte.
+      </div>
+
+      <!-- ===== FORMULAIRE ===== -->
+      <!-- Pas de backend : action="#", les données ne sont envoyées nulle part -->
+      <form id="formFanClub" class="formulaire" action="#">
+
+        <div class="ligne-champs">
+          <div class="champ">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Ex. : Yasmine" required>
+          </div>
+          <div class="champ">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+          </div>
+        </div>
+
+        <div class="ligne-champs">
+          <div class="champ">
+            <label for="album">Album préféré</label>
+            <select id="album" name="album">
+              <option>Pablo Honey</option>
+              <option>The Bends</option>
+              <option selected>OK Computer</option>
+              <option>Kid A</option>
+              <option>Amnesiac</option>
+              <option>Hail to the Thief</option>
+              <option>In Rainbows</option>
+              <option>The King of Limbs</option>
+              <option>A Moon Shaped Pool</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="ville">Ville</label>
+            <input type="text" id="ville" name="ville" placeholder="Ex. : Tunis">
+          </div>
+        </div>
+
+        <div class="champ">
+          <label for="message">Pourquoi aimez-vous Radiohead ?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Votre message..."></textarea>
+        </div>
+
+        <div class="case">
+          <input type="checkbox" id="newsletter" name="newsletter" checked>
+          <label for="newsletter">Je veux recevoir la newsletter du fan club</label>
+        </div>
+
+        <!-- Composant Bootstrap : bouton -->
+        <button type="submit" class="btn btn-radiohead">Rejoindre le fan club</button>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Radiohead Fan Site — site de fans non officiel, réalisé dans le cadre d'un projet HTML/CSS.</p>
+    <p>Site officiel du groupe : <a href="https://radiohead.com" target="_blank">radiohead.com</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Petit script : quand on envoie le formulaire, on affiche l'alerte "Merci" -->
+  <script>
+    document.getElementById("formFanClub").addEventListener("submit", function (e) {
+      e.preventDefault();                                              // ne recharge pas la page
+      document.getElementById("alerteMerci").classList.remove("d-none"); // affiche l'alerte
+      this.reset();                                                     // vide le formulaire
+    });
+  </script>
+</body>
+</html>
