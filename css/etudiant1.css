@@ -127,7 +127,7 @@
 
 /* ----- Jumbotron Bootstrap aux couleurs du site ----- */
 .jumbotron-radiohead {
-  background: linear-gradient(135deg, #1a1a1a, #2b0a0d);
+    background: linear-gradient(rgba(14,14,14,0.75), rgba(43,10,13,0.85)), url("../images/groupe.jpg") center / cover;
   color: var(--texte);
   border-radius: 0;
   margin-bottom: 0;
