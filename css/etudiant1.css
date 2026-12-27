@@ -113,10 +113,10 @@
 }
 
 /* ----- Couleurs des diapositives du carrousel ----- */
-.diapo-ok       { background: linear-gradient(135deg, #cfd8dc, #546e7a); color: #0e0e0e; }
-.diapo-kida     { background: linear-gradient(135deg, #f5f5f5, #8ab4c9); color: #b71c1c; }
-.diapo-rainbows { background: linear-gradient(135deg, #f94144, #f8961e, #90be6d, #577590); color: #0e0e0e; }
-.diapo-moon     { background: linear-gradient(135deg, #2b2b2b, #6c6c6c); color: #ffffff; }
+.diapo-ok       { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-ok.jpg") center / cover; color: #ffffff; }
+.diapo-kida     { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-kida.jpg") center / cover; color: #ffffff; }
+.diapo-rainbows { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-rainbows.jpg") center / cover; color: #ffffff; }
+.diapo-moon     { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-moon.jpg") center / cover; color: #ffffff; }
 
 .centre {
   text-align: center;
