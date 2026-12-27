@@ -1,0 +1,247 @@
+/* =========================================================
+   RADIOHEAD FAN SITE — commun.css
+   Styles partagés par TOUTES les pages (fait à deux).
+   Ce fichier est chargé APRÈS Bootstrap pour passer devant.
+   ========================================================= */
+
+/* ----- 1. Variables : couleurs et polices du site ----- */
+:root {
+  --fond: #0e0e0e;          /* fond presque noir */
+  --fond-carte: #1a1a1a;    /* fond des cartes et blocs */
+  --bordure: #2a2a2a;       /* traits de séparation */
+  --texte: #e8e6e1;         /* texte blanc cassé */
+  --texte-doux: #9a9a9a;    /* texte secondaire */
+  --accent: #e63946;        /* rouge, couleur principale */
+  --accent-2: #4cc9f0;      /* bleu, pour l'effet glitch */
+  --police-titre: 'Space Grotesk', sans-serif;
+  --police-texte: 'Space Mono', monospace;
+}
+
+/* ----- 2. Bases ----- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fond);
+  color: var(--texte);
+  font-family: var(--police-texte);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--police-titre);
+  font-weight: 700;
+}
+
+a,
+a:hover {
+  color: var(--texte);
+  text-decoration: none;   /* Bootstrap souligne les liens au survol : on l'enlève */
+}
+
+/* ----- 3. En-tête et menu (fait en CSS, sans Bootstrap) ----- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--bordure);
+  position: sticky;          /* le menu reste en haut quand on fait défiler */
+  top: 0;
+  background-color: rgba(14, 14, 14, 0.95);
+  z-index: 100;
+}
+
+.logo {
+  font-family: var(--police-titre);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+  line-height: 1.2;
+}
+
+.logo span {
+  display: block;
+  font-family: var(--police-texte);
+  font-size: 0.7rem;
+  color: var(--accent);
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  font-size: 0.9rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s, color 0.3s;
+}
+
+.menu a:hover,
+.menu a.actif {              /* .actif = la page sur laquelle on se trouve */
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* ----- 4. Sections et titres ----- */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.titre-section {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* petit trait rouge sous les titres de section */
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent);
+  margin-top: 10px;
+}
+
+.intro {
+  max-width: 750px;
+  color: var(--texte-doux);
+  margin-bottom: 40px;
+}
+
+/* En-tête simple utilisé en haut des pages intérieures */
+.entete-page {
+  text-align: center;
+  padding: 70px 20px 20px;
+}
+
+.entete-page h1 {
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  letter-spacing: 4px;
+}
+
+.entete-page p {
+  color: var(--texte-doux);
+  max-width: 600px;
+  margin: 10px auto 0;
+}
+
+/* ----- 5. Boutons Bootstrap aux couleurs du site ----- */
+.btn-radiohead {
+  background-color: transparent;
+  border: 2px solid var(--accent);
+  border-radius: 0;
+  color: var(--accent);
+  font-family: var(--police-texte);
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 10px 26px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-radiohead:hover,
+.btn-radiohead:focus {
+  background-color: var(--accent);
+  color: var(--fond);
+  box-shadow: none;
+}
+
+/* ----- 6. Modal Bootstrap en version sombre ----- */
+.modal-content {
+  background-color: var(--fond-carte);
+  color: var(--texte);
+  border: 1px solid var(--bordure);
+  border-radius: 0;
+}
+
+.modal-header,
+.modal-footer {
+  border-color: var(--bordure);
+}
+
+.modal-header .close {
+  color: var(--texte);
+  text-shadow: none;
+  opacity: 0.8;
+}
+
+.modal-body .annee,
+.modal-body .role {
+  color: var(--accent);
+}
+
+/* ----- 7. Carrousel Bootstrap : diapositives en CSS ----- */
+/* Les diapositives sont des blocs colorés : vous pourrez y mettre vos images */
+.diapo {
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px 60px;
+}
+
+.diapo h3 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  letter-spacing: 3px;
+}
+
+.diapo p {
+  max-width: 520px;
+}
+
+.carousel-indicators li {
+  background-color: var(--texte);
+}
+
+/* ----- 8. Pied de page ----- */
+.footer {
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 1px solid var(--bordure);
+  font-size: 0.8rem;
+  color: var(--texte-doux);
+}
+
+.footer p {
+  margin-bottom: 6px;
+}
+
+.footer a {
+  color: var(--accent);
+}
+
+/* ----- 9. Responsive : écrans de téléphone ----- */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+  }
+
+  .section {
+    padding: 50px 16px;
+  }
+
+  .diapo {
+    height: 340px;
+    padding: 20px 40px;
+  }
+}
