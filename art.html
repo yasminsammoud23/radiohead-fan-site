@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiohead Fan Site | Univers visuel</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/commun.css">
+  <link rel="stylesheet" href="css/etudiant2.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">RADIOHEAD<span>fan site</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="histoire.html">Histoire</a></li>
+        <li><a href="membres.html">Membres</a></li>
+        <li><a href="albums.html">Albums</a></li>
+        <li><a href="art.html" class="actif">Univers visuel</a></li>
+        <li><a href="contact.html">Fan club</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="entete-page">
+      <h1>UNIVERS VISUEL</h1>
+      <p>Chez Radiohead, la pochette fait partie de l'album. Derrière presque toutes, un même artiste : Stanley Donwood.</p>
+    </div>
+
+    <!-- ===== Présentation de l'artiste ===== -->
+    <section class="section artiste">
+      <div class="artiste-texte">
+        <h2 class="titre-section">Stanley Donwood</h2>
+        <p>
+          Stanley Donwood est un artiste anglais qui crée les pochettes de Radiohead
+          depuis le milieu des années 90. Il travaille souvent avec Thom Yorke : les
+          deux hommes dessinent, peignent et découpent ensemble pendant que le groupe
+          enregistre.
+        </p>
+        <p>
+          Chaque album a donc son propre univers visuel, qui change autant que la
+          musique : collages informatiques, paysages glacés, cartes couvertes de mots
+          ou taches de couleurs.
+        </p>
+      </div>
+      <!-- Petit bloc décoratif fait uniquement en CSS -->
+      <div class="artiste-deco" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- ===== Composant Bootstrap : CARROUSEL des styles de pochettes ===== -->
+    <section class="section">
+      <h2 class="titre-section">Une pochette, un monde</h2>
+
+      <div id="carrouselArt" class="carousel slide carousel-fade" data-ride="carousel" data-interval="5000">
+        <ol class="carousel-indicators">
+          <li data-target="#carrouselArt" data-slide-to="0" class="active"></li>
+          <li data-target="#carrouselArt" data-slide-to="1"></li>
+          <li data-target="#carrouselArt" data-slide-to="2"></li>
+          <li data-target="#carrouselArt" data-slide-to="3"></li>
+          <li data-target="#carrouselArt" data-slide-to="4"></li>
+        </ol>
+
+        <div class="carousel-inner">
+          <!-- Remplacez chaque bloc .diapo par une image si vous voulez :
+               <img src="images/art-ok.jpg" class="d-block w-100" alt="..."> -->
+          <div class="carousel-item active">
+            <div class="diapo art-ok">
+              <h3>OK Computer</h3>
+              <p>Un collage blanc et bleu rempli de pictogrammes, comme des panneaux de sécurité vus sur un écran d'ordinateur.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo art-kida">
+              <h3>Kid A</h3>
+              <p>Des paysages de montagnes glacées, froids et inquiétants, qui collent à la musique électronique de l'album.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo art-hail">
+              <h3>Hail to the Thief</h3>
+              <p>Des cartes de ville aux couleurs vives, où chaque bâtiment est remplacé par des mots.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo art-rainbows">
+              <h3>In Rainbows</h3>
+              <p>Des couleurs vives et des formes qui semblent couler, comme de la peinture encore liquide.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="diapo art-moon">
+              <h3>A Moon Shaped Pool</h3>
+              <p>Des tableaux abstraits en noir, blanc et gris, aussi calmes et mélancoliques que l'album.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="carousel-control-prev" href="#carrouselArt" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Précédent</span>
+        </a>
+        <a class="carousel-control-next" href="#carrouselArt" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Suivant</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Trois idées clés (Flexbox) ===== -->
+    <section class="section">
+      <h2 class="titre-section">Ce qui rend leur univers unique</h2>
+      <div class="idees">
+        <div class="idee">
+          <span class="numero">01</span>
+          <h3>Un seul artiste</h3>
+          <p>Le même duo crée les visuels depuis presque trente ans, ce qui donne une vraie cohérence à toute la discographie.</p>
+        </div>
+        <div class="idee">
+          <span class="numero">02</span>
+          <h3>L'image suit le son</h3>
+          <p>Quand la musique devient électronique, froide ou calme, les images changent avec elle.</p>
+        </div>
+        <div class="idee">
+          <span class="numero">03</span>
+          <h3>Bien plus qu'une pochette</h3>
+          <p>Les mêmes visuels se retrouvent sur les affiches, les livrets, les sites et les décors de concert.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Radiohead Fan Site — site de fans non officiel, réalisé dans le cadre d'un projet HTML/CSS.</p>
+    <p>Site officiel du groupe : <a href="https://radiohead.com" target="_blank">radiohead.com</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
