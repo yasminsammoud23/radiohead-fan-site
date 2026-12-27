@@ -15,7 +15,7 @@
   align-items: center;
   text-align: center;
   padding: 40px 20px;
-  background: radial-gradient(circle at center, #2b0a0d 0%, var(--fond) 70%);
+    background: linear-gradient(rgba(14,14,14,0.7), rgba(14,14,14,0.95)), url("../images/ere-ok.jpg") center / cover;
 }
 
 .hero-sur-titre {
@@ -113,7 +113,7 @@
 }
 
 /* ----- Couleurs des diapositives du carrousel ----- */
-.diapo-ok       { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-ok.jpg") center / cover; color: #ffffff; }
+.diapo-ok       { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/hero.jpg") center / cover; color: #ffffff; }
 .diapo-kida     { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-kida.jpg") center / cover; color: #ffffff; }
 .diapo-rainbows { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-rainbows.jpg") center / cover; color: #ffffff; }
 .diapo-moon     { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/ere-moon.jpg") center / cover; color: #ffffff; }
