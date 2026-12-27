@@ -6,12 +6,12 @@ Site de fans non officiel consacré au groupe Radiohead, réalisé en binôme po
 
 | Page | Fichier | Composants Bootstrap | Réalisée par |
 |---|---|---|---|
-| Accueil | index.html | Carrousel, boutons | Étudiant 1 |
-| Histoire | histoire.html | Jumbotron, bouton | Étudiant 1 |
-| Membres | membres.html | Cards, modals | Étudiant 1 |
-| Albums | albums.html | Cards, modals | Étudiant 2 |
-| Univers visuel | art.html | Carrousel | Étudiant 2 |
-| Fan club | contact.html | Alert, bouton | Étudiant 2 |
+| Accueil | index.html | Carrousel, boutons | Yasmine |
+| Histoire | histoire.html | Jumbotron, bouton | Yasmine |
+| Membres | membres.html | Cards, modals | Yasmine |
+| Albums | albums.html | Cards, modals | Aziz |
+| Univers visuel | art.html | Carrousel | Aziz |
+| Fan club | contact.html | Alert, bouton | Aziz |
 
 ## Technologies
 
@@ -22,8 +22,8 @@ Site de fans non officiel consacré au groupe Radiohead, réalisé en binôme po
 ## Organisation des styles
 
 - `css/commun.css` : couleurs, menu, pied de page, boutons (fait ensemble)
-- `css/etudiant1.css` : styles des pages de l'étudiant 1
-- `css/etudiant2.css` : styles des pages de l'étudiant 2
+- `css/etudiant1.css` : styles des pages de Yasmine
+- `css/etudiant2.css` : styles des pages de Aziz
 
 ## Lancer le site
 
