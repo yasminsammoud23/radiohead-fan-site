@@ -1,0 +1,277 @@
+/* =========================================================
+   RADIOHEAD FAN SITE — etudiant2.css
+   Styles des pages de l'étudiant 2 :
+   albums.html, art.html, contact.html
+   ========================================================= */
+
+/* ================== PAGE ALBUMS ================== */
+
+/* ----- Grille des albums (CSS Grid) ----- */
+.grille-albums {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* ----- Card Bootstrap en version sombre ----- */
+.carte-album {
+  background-color: var(--fond-carte);
+  border: 1px solid var(--bordure);
+  border-radius: 0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte-album:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(230, 57, 70, 0.25);
+}
+
+/* au survol, la pochette s'agrandit légèrement */
+.carte-album:hover .pochette {
+  transform: scale(1.04);
+}
+
+/* fausse pochette carrée en CSS (à remplacer par une <img>) */
+.pochette {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  font-family: var(--police-titre);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: transform 0.4s;
+}
+
+/* une couleur différente pour chaque album */
+.pochette-pablo    { background: linear-gradient(135deg, #f4d35e, #ee964b); color: #1a1a1a; }
+.pochette-bends    { background: linear-gradient(135deg, #e5e5e5, #a0a0a0); color: #1a1a1a; }
+.pochette-ok       { background: linear-gradient(135deg, #cfd8dc, #546e7a); color: #0e0e0e; }
+.pochette-kida     { background: linear-gradient(135deg, #f5f5f5, #8ab4c9); color: #b71c1c; }
+.pochette-amnesiac { background: linear-gradient(135deg, #7f5539, #2b1a10); color: #f1e3d3; }
+.pochette-hail     { background: linear-gradient(135deg, #ffbe0b, #fb5607, #3a86ff); color: #0e0e0e; }
+.pochette-rainbows { background: linear-gradient(135deg, #f94144, #f8961e, #90be6d, #577590); color: #0e0e0e; }
+.pochette-limbs    { background: linear-gradient(135deg, #2d6a4f, #081c15); color: #d8f3dc; }
+.pochette-moon     { background: linear-gradient(135deg, #f0f0f0, #6c6c6c); color: #111111; }
+
+.carte-album .card-title {
+  font-size: 1.15rem;
+  margin-bottom: 2px;
+}
+
+.annee {
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.carte-album .card-text {
+  color: var(--texte-doux);
+  font-size: 0.85rem;
+}
+
+/* liste des titres dans les modals */
+.liste-titres {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.liste-titres li::marker {
+  color: var(--accent);
+}
+
+/* ================== PAGE UNIVERS VISUEL ================== */
+
+/* ----- Présentation de l'artiste (Flexbox) ----- */
+.artiste {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.artiste-texte {
+  flex: 2;
+}
+
+.artiste-texte p {
+  color: var(--texte-doux);
+}
+
+/* bloc décoratif : trois carrés superposés et inclinés */
+.artiste-deco {
+  flex: 1;
+  position: relative;
+  height: 260px;
+}
+
+.artiste-deco span {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  top: 50%;
+  left: 50%;
+  border: 3px solid var(--accent);
+  transition: transform 0.6s;
+}
+
+.artiste-deco span:nth-child(1) { transform: translate(-50%, -50%) rotate(0deg); }
+.artiste-deco span:nth-child(2) { transform: translate(-50%, -50%) rotate(15deg);  border-color: var(--accent-2); }
+.artiste-deco span:nth-child(3) { transform: translate(-50%, -50%) rotate(30deg);  border-color: var(--texte); }
+
+/* au survol, les carrés tournent */
+.artiste-deco:hover span:nth-child(1) { transform: translate(-50%, -50%) rotate(45deg); }
+.artiste-deco:hover span:nth-child(2) { transform: translate(-50%, -50%) rotate(90deg); }
+.artiste-deco:hover span:nth-child(3) { transform: translate(-50%, -50%) rotate(135deg); }
+
+/* ----- Couleurs des diapositives du carrousel ----- */
+.art-ok       { background: linear-gradient(135deg, #eef2f5, #6c8ea4); color: #0e0e0e; }
+.art-kida     { background: linear-gradient(180deg, #ffffff, #9bb7c9 60%, #3d5a6c); color: #7a0f0f; }
+.art-hail     { background: linear-gradient(135deg, #ffbe0b, #fb5607, #8338ec, #3a86ff); color: #0e0e0e; }
+.art-rainbows { background: linear-gradient(135deg, #f94144, #f8961e, #f9c74f, #90be6d, #577590); color: #0e0e0e; }
+.art-moon     { background: linear-gradient(135deg, #111111, #777777); color: #ffffff; }
+
+/* ----- Trois idées clés (Flexbox) ----- */
+.idees {
+  display: flex;
+  gap: 25px;
+}
+
+.idee {
+  flex: 1;
+  background-color: var(--fond-carte);
+  padding: 25px;
+  border-top: 3px solid var(--accent);
+}
+
+.numero {
+  font-family: var(--police-titre);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.idee h3 {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.idee p {
+  color: var(--texte-doux);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ================== PAGE FAN CLUB ================== */
+
+.zone-formulaire {
+  max-width: 750px;
+}
+
+/* ----- Alert Bootstrap aux couleurs du site ----- */
+.alert-radiohead {
+  background-color: rgba(230, 57, 70, 0.12);
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  color: var(--texte);
+}
+
+.alert-radiohead .close {
+  color: var(--texte);
+  text-shadow: none;
+}
+
+.alert-success {
+  border-radius: 0;
+}
+
+/* ----- Formulaire (fait en CSS, sans Bootstrap) ----- */
+.formulaire {
+  background-color: var(--fond-carte);
+  padding: 35px;
+  border: 1px solid var(--bordure);
+}
+
+.ligne-champs {
+  display: flex;
+  gap: 20px;
+}
+
+.champ {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.champ label {
+  font-size: 0.85rem;
+  color: var(--texte-doux);
+  margin-bottom: 6px;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  background-color: var(--fond);
+  color: var(--texte);
+  border: 1px solid var(--bordure);
+  padding: 10px 12px;
+  font-family: var(--police-texte);
+  font-size: 0.9rem;
+  transition: border-color 0.3s;
+}
+
+/* le champ actif devient rouge */
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.case {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  font-size: 0.85rem;
+}
+
+.case label {
+  margin: 0;
+}
+
+.case input {
+  accent-color: var(--accent);   /* case cochée en rouge */
+  width: 18px;
+  height: 18px;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  .artiste,
+  .idees,
+  .ligne-champs {
+    flex-direction: column;
+  }
+
+  .artiste {
+    gap: 20px;
+  }
+
+  .artiste-deco {
+    width: 100%;
+    height: 200px;
+  }
+
+  .ligne-champs {
+    gap: 0;
+  }
+
+  .formulaire {
+    padding: 22px;
+  }
+}

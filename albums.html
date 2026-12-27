@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiohead Fan Site | Albums</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/commun.css">
+  <link rel="stylesheet" href="css/etudiant2.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">RADIOHEAD<span>fan site</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="histoire.html">Histoire</a></li>
+        <li><a href="membres.html">Membres</a></li>
+        <li><a href="albums.html" class="actif">Albums</a></li>
+        <li><a href="art.html">Univers visuel</a></li>
+        <li><a href="contact.html">Fan club</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="entete-page">
+      <h1>DISCOGRAPHIE</h1>
+      <p>Neuf albums studio, de 1993 à 2016. Chaque album a sa couleur : survolez les cartes, puis cliquez pour les détails.</p>
+    </div>
+
+    <section class="section">
+      <!-- Grille faite en CSS Grid ; chaque album est un composant Bootstrap "card" -->
+      <div class="grille-albums">
+
+        <!-- Album 1 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/pablo.jpg" class="card-img-top" alt="Pochette de Pablo Honey"> -->
+          <div class="pochette pochette-pablo">PABLO<br>HONEY</div>
+          <div class="card-body">
+            <h3 class="card-title">Pablo Honey</h3>
+            <p class="annee">1993</p>
+            <p class="card-text">Le premier album, un rock à guitares énergique, porté par le succès de « Creep ».</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalPablo">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 2 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/bends.jpg" class="card-img-top" alt="Pochette de The Bends"> -->
+          <div class="pochette pochette-bends">THE BENDS</div>
+          <div class="card-body">
+            <h3 class="card-title">The Bends</h3>
+            <p class="annee">1995</p>
+            <p class="card-text">Un rock plus riche et plus émouvant, qui fait mûrir le groupe.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalBends">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 3 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/ok.jpg" class="card-img-top" alt="Pochette de OK Computer"> -->
+          <div class="pochette pochette-ok">OK<br>COMPUTER</div>
+          <div class="card-body">
+            <h3 class="card-title">OK Computer</h3>
+            <p class="annee">1997</p>
+            <p class="card-text">Le chef-d'œuvre qui les rend célèbres dans le monde entier.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalOk">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 4 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/kida.jpg" class="card-img-top" alt="Pochette de Kid A"> -->
+          <div class="pochette pochette-kida">KID A</div>
+          <div class="card-body">
+            <h3 class="card-title">Kid A</h3>
+            <p class="annee">2000</p>
+            <p class="card-text">Le grand virage vers la musique électronique.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalKida">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 5 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/amnesiac.jpg" class="card-img-top" alt="Pochette de Amnesiac"> -->
+          <div class="pochette pochette-amnesiac">AMNESIAC</div>
+          <div class="card-body">
+            <h3 class="card-title">Amnesiac</h3>
+            <p class="annee">2001</p>
+            <p class="card-text">Le frère jumeau de Kid A, enregistré pendant les mêmes séances.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalAmnesiac">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 6 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/hail.jpg" class="card-img-top" alt="Pochette de Hail to the Thief"> -->
+          <div class="pochette pochette-hail">HAIL<br>TO THE THIEF</div>
+          <div class="card-body">
+            <h3 class="card-title">Hail to the Thief</h3>
+            <p class="annee">2003</p>
+            <p class="card-text">Le retour des guitares, mêlées à l'électronique.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalHail">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 7 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/rainbows.jpg" class="card-img-top" alt="Pochette de In Rainbows"> -->
+          <div class="pochette pochette-rainbows">IN<br>RAINBOWS</div>
+          <div class="card-body">
+            <h3 class="card-title">In Rainbows</h3>
+            <p class="annee">2007</p>
+            <p class="card-text">L'album vendu en ligne à prix libre.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalRainbows">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 8 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/limbs.jpg" class="card-img-top" alt="Pochette de The King of Limbs"> -->
+          <div class="pochette pochette-limbs">THE<br>KING OF LIMBS</div>
+          <div class="card-body">
+            <h3 class="card-title">The King of Limbs</h3>
+            <p class="annee">2011</p>
+            <p class="card-text">Un album court, construit autour de rythmes en boucle.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalLimbs">Voir les détails</button>
+          </div>
+        </div>
+        <!-- Album 9 -->
+        <div class="card carte-album">
+          <!-- Remplacez ce bloc par : <img src="images/moon.jpg" class="card-img-top" alt="Pochette de A Moon Shaped Pool"> -->
+          <div class="pochette pochette-moon">A<br>MOON SHAPED POOL</div>
+          <div class="card-body">
+            <h3 class="card-title">A Moon Shaped Pool</h3>
+            <p class="annee">2016</p>
+            <p class="card-text">Un album calme et orchestral.</p>
+            <button type="button" class="btn btn-radiohead btn-sm" data-toggle="modal" data-target="#modalMoon">Voir les détails</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Composant Bootstrap : MODALS (un par album) ===== -->
+
+  <div class="modal fade" id="modalPablo" tabindex="-1" aria-labelledby="titrepablo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrepablo">Pablo Honey</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 1993</p>
+          <p>Radiohead se fait connaître avec un rock alternatif direct, proche des groupes de l'époque. L'album contient leur premier grand succès.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Creep</li>
+            <li>Anyone Can Play Guitar</li>
+            <li>Stop Whispering</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalBends" tabindex="-1" aria-labelledby="titrebends" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrebends">The Bends</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 1995</p>
+          <p>Plus travaillé que le premier, cet album montre l'ambition du groupe et des chansons plus personnelles. C'est aussi le début de la collaboration avec l'artiste Stanley Donwood.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Fake Plastic Trees</li>
+            <li>High and Dry</li>
+            <li>Street Spirit (Fade Out)</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalOk" tabindex="-1" aria-labelledby="titreok" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titreok">OK Computer</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 1997</p>
+          <p>Un album sur la technologie, la vitesse et la solitude dans le monde moderne. Il est souvent cité parmi les meilleurs albums de tous les temps.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Paranoid Android</li>
+            <li>Karma Police</li>
+            <li>No Surprises</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalKida" tabindex="-1" aria-labelledby="titrekida" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrekida">Kid A</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2000</p>
+          <p>Synthétiseurs, voix déformées et rythmes programmés : le groupe surprend tout le monde en s'éloignant du rock à guitares.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Everything In Its Right Place</li>
+            <li>Idioteque</li>
+            <li>How to Disappear Completely</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalAmnesiac" tabindex="-1" aria-labelledby="titreamnesiac" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titreamnesiac">Amnesiac</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2001</p>
+          <p>Plus sombre et plus étrange, l'album mélange électronique, piano et même des cuivres façon jazz.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Pyramid Song</li>
+            <li>Knives Out</li>
+            <li>I Might Be Wrong</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalHail" tabindex="-1" aria-labelledby="titrehail" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrehail">Hail to the Thief</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2003</p>
+          <p>Enregistré rapidement, cet album réunit les deux visages du groupe : le rock des débuts et les expériences des années 2000.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>There There</li>
+            <li>2 + 2 = 5</li>
+            <li>Go to Sleep</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalRainbows" tabindex="-1" aria-labelledby="titrerainbows" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrerainbows">In Rainbows</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2007</p>
+          <p>Chaleureux et lumineux, c'est l'un de leurs albums les plus accessibles. Sa sortie à prix libre a fait parler le monde entier.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Reckoner</li>
+            <li>Weird Fishes/Arpeggi</li>
+            <li>Nude</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalLimbs" tabindex="-1" aria-labelledby="titrelimbs" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titrelimbs">The King of Limbs</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2011</p>
+          <p>Le groupe explore des rythmes répétitifs et organiques, inspirés de la nature et de la musique électronique.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Lotus Flower</li>
+            <li>Bloom</li>
+            <li>Codex</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalMoon" tabindex="-1" aria-labelledby="titremoon" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titremoon">A Moon Shaped Pool</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <p class="annee">Sortie : 2016</p>
+          <p>Cordes, piano et chœurs : un album mélancolique et délicat, arrangé en grande partie par Jonny Greenwood.</p>
+          <h6>Titres phares</h6>
+          <ul class="liste-titres">
+            <li>Burn the Witch</li>
+            <li>Daydreaming</li>
+            <li>True Love Waits</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-radiohead btn-sm" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Radiohead Fan Site — site de fans non officiel, réalisé dans le cadre d'un projet HTML/CSS.</p>
+    <p>Site officiel du groupe : <a href="https://radiohead.com" target="_blank">radiohead.com</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
